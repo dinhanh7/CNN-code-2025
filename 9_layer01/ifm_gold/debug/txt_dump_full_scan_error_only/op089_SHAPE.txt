@@ -1,0 +1,7 @@
+OP #89: SHAPE
+
+=== OFM ===
+name    : build_efficientnetv2_b0_full_bnless/block5b_se_reshape/Shape
+shape   : [2]
+values(int):
+[  1 672]

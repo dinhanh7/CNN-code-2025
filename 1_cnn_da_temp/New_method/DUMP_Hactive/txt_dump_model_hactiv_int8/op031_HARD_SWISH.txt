@@ -1,0 +1,26 @@
+MODEL : model_hactiv_int8.tflite
+OP #31: HARD_SWISH
+
+=== IFM0 ===
+name    : build_efficientnetv2_b0_full_bnless/block4a_se_reduce/BiasAdd;build_efficientnetv2_b0_full_bnless/block4a_se_reduce/Conv2D;build_efficientnetv2_b0_full_bnless/block4a_se_reduce/BiasAdd/ReadVariableOp
+index   : 228
+shape   : [1, 1, 1, 12]
+dtype   : <class 'numpy.int8'>
+quant   : {'scales': [0.1853279322385788], 'zero_points': [54], 'axis': 0, 'scale_tuple': 0.1853279322385788, 'zp_tuple': 54}
+values(int):
+[[[[ 35  -5  31  31  36  25  33  33  39  25 -37  34]]]]
+
+=== IFM1 ===
+N/A
+
+=== BIAS ===
+N/A
+
+=== OFM ===
+name    : build_efficientnetv2_b0_full_bnless/block4a_se_reduce/mul;build_efficientnetv2_b0_full_bnless/block1a_project_activation/add/y;build_efficientnetv2_b0_full_bnless/block4a_se_reduce/Relu6;build_efficientnetv2_b0_full_bnless/block4a_se_reduce/add;build_efficientnetv2_b0_full_bnless/stem_activation/truediv;build_efficientnetv2_b0_full_bnless/block1a_project_activation/truediv/y;build_efficientnetv2_b0_full_bnless/block4a_se_reduce/truediv;build_efficientnetv2_b0_full_bnless/block1a_project_activation/truediv/y
+index   : 229
+shape   : [1, 1, 1, 12]
+dtype   : <class 'numpy.int8'>
+quant   : {'scales': [0.05417167767882347], 'zero_points': [-121], 'axis': 0, 'scale_tuple': 0.05417167767882347, 'zp_tuple': -121}
+values(int):
+[[[[-121 -121 -121 -121 -121 -121 -121 -121 -123 -121 -121 -121]]]]

@@ -1,0 +1,31 @@
+Block,Type,Layer Role,L-Type,input,Shape,Size
+block1a,Fused,Fused 3x3,Spatial,IFM,1x150x150x40,900000
+block1a,Fused,Fused 3x3,Spatial,WEIGHTS,3x3x40x16,5760
+block1b,Fused,Fused 3x3,Spatial,IFM,1x150x150x16,360000
+block1b,Fused,Fused 3x3,Spatial,WEIGHTS,3x3x16x16,2304
+block2a,Fused,Fused 3x3,Spatial,IFM,1x150x150x16,360000
+block2a,Fused,Fused 3x3,Spatial,WEIGHTS,3x3x16x64,9216
+block2a,Fused,Project,PWC,IFM,1x75x75x64,360000
+block2a,Fused,Project,PWC,WEIGHTS,1x1x64x40,2560
+block2b,Fused,Fused 3x3,Spatial,IFM,1x75x75x40,225000
+block2b,Fused,Fused 3x3,Spatial,WEIGHTS,3x3x40x160,57600
+block2b,Fused,Project,PWC,IFM,1x75x75x160,900000
+block2b,Fused,Project,PWC,WEIGHTS,1x1x160x40,6400
+block2c,Fused,Fused 3x3,Spatial,IFM,1x75x75x40,225000
+block2c,Fused,Fused 3x3,Spatial,WEIGHTS,3x3x40x160,57600
+block2c,Fused,Project,PWC,IFM,1x75x75x160,900000
+block2c,Fused,Project,PWC,WEIGHTS,1x1x160x40,6400
+block3a,Fused,Fused 3x3,Spatial,IFM,1x75x75x40,225000
+block3a,Fused,Fused 3x3,Spatial,WEIGHTS,3x3x40x160,57600
+block3a,Fused,Project,PWC,IFM,1x38x38x160,231040
+block3a,Fused,Project,PWC,WEIGHTS,1x1x160x56,8960
+block3b,Fused,Fused 3x3,Spatial,IFM,1x38x38x56,80864
+block3b,Fused,Fused 3x3,Spatial,WEIGHTS,3x3x56x224,112896
+block3b,Fused,Project,PWC,IFM,1x38x38x224,323456
+block3b,Fused,Project,PWC,WEIGHTS,1x1x224x56,12544
+block3c,Fused,Fused 3x3,Spatial,IFM,1x38x38x56,80864
+block3c,Fused,Fused 3x3,Spatial,WEIGHTS,3x3x56x224,112896
+block3c,Fused,Project,PWC,IFM,1x38x38x224,323456
+block3c,Fused,Project,PWC,WEIGHTS,1x1x224x56,12544
+block4a,MBConv,Expand,PWC,IFM,1x38x38x56,80864
+block4a,MBConv,Expand,PWC,WEIGHTS,1x1x56x224,12544

@@ -1,0 +1,13 @@
+OP #33: CONV_2D
+
+=== OFM ===
+name    : build_efficientnetv2_b0_full_bnless/block4a_se_expand/BiasAdd;build_efficientnetv2_b0_full_bnless/block6h_project_conv/Conv2D;build_efficientnetv2_b0_full_bnless/block4a_se_expand/Conv2D;build_efficientnetv2_b0_full_bnless/block4a_se_expand/BiasAdd/ReadVariableOp
+shape   : [1, 1, 1, 192]
+values(int):
+[[[[-41  58  23  32  51  45  64  42  43  57  51  47  36  29  52  47  42  57  37  10  37  58  31  72  29  51  37  78
+     54  61  20  82  31  66  43  55  -6  50  46  62  49  66  59  23  28  35  28  45  37  27  49  41   2  45  51  19
+     15  25  24  27  46  45  52  76  57  48  28  61  45  38  35  27  39  18  52  30 -44  49  79  55  58 -10  39  50
+     40  24  68  23  48  42  50  28  83 -16  59  24  42  21  44  41  27  18   8  41  43  56  48  50  19  82  27  48
+     39  53  60  52  53  42  65  56  41  70  31  55  45  45  64  30  28  53  70  26  37  60  38  58  49  76  68  67
+     25  38  25  49  43  28  27  26  19  72  42  49  48  57  52  36  51  42  38  30  41  28  47  21  44  49  28  68
+    -70  35  48  36  46  55  56  33  64  33  24  17  22  63  63  -7  27  25  41  65  69  58  64  22]]]]

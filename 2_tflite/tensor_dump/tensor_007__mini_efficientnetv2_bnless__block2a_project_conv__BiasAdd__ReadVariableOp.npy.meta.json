@@ -1,0 +1,12 @@
+{
+  "index": 7,
+  "name": "mini_efficientnetv2_bnless/block2a_project_conv/BiasAdd/ReadVariableOp",
+  "shape": [
+    32
+  ],
+  "dtype": "<class 'numpy.int32'>",
+  "quantization": [
+    0.0,
+    0
+  ]
+}

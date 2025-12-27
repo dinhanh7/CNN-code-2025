@@ -1,0 +1,10 @@
+{
+  "index": 17,
+  "name": "mini_efficientnetv2_bnless/rescaling/Cast/x",
+  "shape": [],
+  "dtype": "<class 'numpy.int8'>",
+  "quantization": [
+    1.5378702300949953e-05,
+    -128
+  ]
+}

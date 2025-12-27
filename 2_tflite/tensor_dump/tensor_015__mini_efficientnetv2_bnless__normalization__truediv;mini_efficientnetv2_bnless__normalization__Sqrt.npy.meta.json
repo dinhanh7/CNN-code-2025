@@ -1,0 +1,15 @@
+{
+  "index": 15,
+  "name": "mini_efficientnetv2_bnless/normalization/truediv;mini_efficientnetv2_bnless/normalization/Sqrt",
+  "shape": [
+    1,
+    1,
+    1,
+    3
+  ],
+  "dtype": "<class 'numpy.int8'>",
+  "quantization": [
+    0.017507003620266914,
+    -128
+  ]
+}

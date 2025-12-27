@@ -1,0 +1,27 @@
+MODEL : efficientnetv2_b0_bnless_int8.tflite
+OP #126: HARD_SWISH
+
+=== IFM0 ===
+name    : build_efficientnetv2_b0_full_bnless/block5d_se_reduce/BiasAdd;build_efficientnetv2_b0_full_bnless/block6a_se_reduce/Conv2D;build_efficientnetv2_b0_full_bnless/block5d_se_reduce/Conv2D;build_efficientnetv2_b0_full_bnless/block5d_se_reduce/BiasAdd/ReadVariableOp
+index   : 322
+shape   : [1, 1, 1, 28]
+dtype   : <class 'numpy.int8'>
+quant   : {'scales': [0.046717267483472824], 'zero_points': [-57], 'axis': 0, 'scale_tuple': 0.046717267483472824, 'zp_tuple': -57}
+values(int):
+[[[[ -4 -37 -39 -27 -43 -38 -47 -26  -5 -49   9 -17  -3 -33 -57 -41 -21  15  32 -35 -19 -47   0 -21 -52 -25 -35 -41]]]]
+
+=== IFM1 ===
+N/A
+
+=== BIAS ===
+N/A
+
+=== OFM ===
+name    : build_efficientnetv2_b0_full_bnless/block5d_se_reduce/truediv;build_efficientnetv2_b0_full_bnless/block1a_project_activation/truediv/y;build_efficientnetv2_b0_full_bnless/block1a_project_activation/add/y;build_efficientnetv2_b0_full_bnless/block5d_se_reduce/Relu6;build_efficientnetv2_b0_full_bnless/block5d_se_reduce/add;build_efficientnetv2_b0_full_bnless/block5d_se_reduce/mul;build_efficientnetv2_b0_full_bnless/block2a_expand_activation/truediv;build_efficientnetv2_b0_full_bnless/block1a_project_activation/truediv/y
+index   : 323
+shape   : [1, 1, 1, 28]
+dtype   : <class 'numpy.int8'>
+quant   : {'scales': [0.03525650128722191], 'zero_points': [-117], 'axis': 0, 'scale_tuple': 0.03525650128722191, 'zp_tuple': -117}
+values(int):
+[[[[ -53 -100 -102  -88 -106 -101 -109  -87  -55 -111  -30  -74  -51  -95 -117 -104  -80  -22    1  -97  -77 -109
+     -46  -80 -113  -85  -97 -104]]]]

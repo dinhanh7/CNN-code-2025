@@ -1,0 +1,7 @@
+OP #78: CONV_2D
+
+=== OFM ===
+name    : build_efficientnetv2_b0_full_bnless/block5a_se_reduce/BiasAdd;build_efficientnetv2_b0_full_bnless/block5a_se_reduce/Conv2D;build_efficientnetv2_b0_full_bnless/block5a_se_reduce/BiasAdd/ReadVariableOp
+shape   : [1, 1, 1, 24]
+values(int):
+[[[[-48 -49 -40 -52 -41 -69 -57 -46 -49 -84 -74 -25  -9 -61 -41 -58 -46 -43 -47 -50 -63 -14 -36 -45]]]]

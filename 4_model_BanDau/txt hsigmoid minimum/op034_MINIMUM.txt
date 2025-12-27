@@ -1,0 +1,44 @@
+MODEL : efficientnetv2_b0_bnless_int8.tflite
+OP #34: MINIMUM
+
+=== IFM0 ===
+name    : build_efficientnetv2_b0_full_bnless/block4a_se_expand/Add;build_efficientnetv2_b0_full_bnless/block4a_se_expand/Mul;build_efficientnetv2_b0_full_bnless/block4a_se_expand/BiasAdd/ReadVariableOp;build_efficientnetv2_b0_full_bnless/block4a_se_expand/BiasAdd;build_efficientnetv2_b0_full_bnless/block4a_se_expand/Const;build_efficientnetv2_b0_full_bnless/block4a_se_expand/Const_1;build_efficientnetv2_b0_full_bnless/block6h_project_conv/Conv2D;build_efficientnetv2_b0_full_bnless/block4a_se_expand/Conv2D
+index   : 246
+shape   : [1, 1, 1, 192]
+dtype   : <class 'numpy.int8'>
+quant   : {'scales': [0.007550750393420458], 'zero_points': [-5], 'axis': 0, 'scale_tuple': 0.007550750393420458, 'zp_tuple': -5}
+values(int):
+[[[[  8 127 108 121 127 127 127 127 127 127 127 127 127 117 127 127 127 127 127  88 127 127 120 127 117 127 127 127
+    127 127 103 127 121 127 127 127  63 127 127 127 127 127 127 107 115 126 116 127 127 114 127 127  75 127 127 102
+     95 111 109 115 127 127 127 127 127 127 116 127 127 127 127 114 127 101 127 119   4 127 127 127 127  57 127 127
+    127 110 127 107 127 127 127 116 127  48 127 110 127 105 127 127 114 100  85 127 127 127 127 127 102 127 114 127
+    127 127 127 127 127 127 127 127 127 127 121 127 127 127 127 119 116 127 127 112 127 127 127 127 127 127 127 127
+    111 127 112 127 127 116 114 112 102 127 127 127 127 127 127 127 127 127 127 119 127 115 127 105 127 127 116 127
+    -38 127 127 127 127 127 127 123 127 124 110  98 106 127 127  62 115 111 127 127 127 127 127 107]]]]
+
+=== IFM1 ===
+name    : build_efficientnetv2_b0_full_bnless/block4a_se_expand/clip_by_value/Minimum/y
+index   : 166
+shape   : []
+dtype   : <class 'numpy.int8'>
+quant   : {'scales': [0.007550750393420458], 'zero_points': [-5], 'axis': 0, 'scale_tuple': 0.007550750393420458, 'zp_tuple': -5}
+values(int):
+127
+
+=== BIAS ===
+N/A
+
+=== OFM ===
+name    : build_efficientnetv2_b0_full_bnless/block4a_se_expand/clip_by_value/Minimum
+index   : 247
+shape   : [1, 1, 1, 192]
+dtype   : <class 'numpy.int8'>
+quant   : {'scales': [0.007550750393420458], 'zero_points': [-5], 'axis': 0, 'scale_tuple': 0.007550750393420458, 'zp_tuple': -5}
+values(int):
+[[[[  8 127 108 121 127 127 127 127 127 127 127 127 127 117 127 127 127 127 127  88 127 127 120 127 117 127 127 127
+    127 127 103 127 121 127 127 127  63 127 127 127 127 127 127 107 115 126 116 127 127 114 127 127  75 127 127 102
+     95 111 109 115 127 127 127 127 127 127 116 127 127 127 127 114 127 101 127 119   4 127 127 127 127  57 127 127
+    127 110 127 107 127 127 127 116 127  48 127 110 127 105 127 127 114 100  85 127 127 127 127 127 102 127 114 127
+    127 127 127 127 127 127 127 127 127 127 121 127 127 127 127 119 116 127 127 112 127 127 127 127 127 127 127 127
+    111 127 112 127 127 116 114 112 102 127 127 127 127 127 127 127 127 127 127 119 127 115 127 105 127 127 116 127
+    -38 127 127 127 127 127 127 123 127 124 110  98 106 127 127  62 115 111 127 127 127 127 127 107]]]]

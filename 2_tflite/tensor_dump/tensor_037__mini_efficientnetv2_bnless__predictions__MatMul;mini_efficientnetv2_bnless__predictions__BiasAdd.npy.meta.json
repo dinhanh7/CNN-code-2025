@@ -1,0 +1,13 @@
+{
+  "index": 37,
+  "name": "mini_efficientnetv2_bnless/predictions/MatMul;mini_efficientnetv2_bnless/predictions/BiasAdd",
+  "shape": [
+    1,
+    1000
+  ],
+  "dtype": "<class 'numpy.int8'>",
+  "quantization": [
+    0.0405970998108387,
+    -6
+  ]
+}

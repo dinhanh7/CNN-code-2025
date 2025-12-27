@@ -1,0 +1,15 @@
+{
+  "index": 8,
+  "name": "mini_efficientnetv2_bnless/block2a_project_conv/Conv2D",
+  "shape": [
+    32,
+    1,
+    1,
+    64
+  ],
+  "dtype": "<class 'numpy.int8'>",
+  "quantization": [
+    0.0,
+    0
+  ]
+}

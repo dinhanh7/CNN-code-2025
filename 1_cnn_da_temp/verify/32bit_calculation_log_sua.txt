@@ -1,0 +1,115 @@
+=== MulElementwise Calculation Log (QuantizeMultiplier_sua) ===
+Quantized_multiplier: 1451819008
+Output_shift: -8
+Input1_offset: 128
+Input2_offset: 128
+Output_offset: -45
+=====================================
+Index: 0
+  Input1 (x): 126
+  Input2 (w): 127
+  Input1_val (x + offset): 254
+  Input2_val (w + offset): 255
+  Product: 64770
+  Quantized_multiplier: 1451819008
+  Output_shift: -8
+  After multiplication: 171
+  Unclamped result: 126
+  Final output: 126
+  ---
+Index: 1
+  Input1 (x): 77
+  Input2 (w): 127
+  Input1_val (x + offset): 205
+  Input2_val (w + offset): 255
+  Product: 52275
+  Quantized_multiplier: 1451819008
+  Output_shift: -8
+  After multiplication: 138
+  Unclamped result: 93
+  Final output: 93
+  ---
+Index: 2
+  Input1 (x): -53
+  Input2 (w): 127
+  Input1_val (x + offset): 75
+  Input2_val (w + offset): 255
+  Product: 19125
+  Quantized_multiplier: 1451819008
+  Output_shift: -8
+  After multiplication: 51
+  Unclamped result: 6
+  Final output: 6
+  ---
+Index: 3
+  Input1 (x): -119
+  Input2 (w): 127
+  Input1_val (x + offset): 9
+  Input2_val (w + offset): 255
+  Product: 2295
+  Quantized_multiplier: 1451819008
+  Output_shift: -8
+  After multiplication: 6
+  Unclamped result: -39
+  Final output: -39
+  ---
+Index: 4
+  Input1 (x): -68
+  Input2 (w): 127
+  Input1_val (x + offset): 60
+  Input2_val (w + offset): 255
+  Product: 15300
+  Quantized_multiplier: 1451819008
+  Output_shift: -8
+  After multiplication: 40
+  Unclamped result: -5
+  Final output: -5
+  ---
+Index: 5
+  Input1 (x): 97
+  Input2 (w): 127
+  Input1_val (x + offset): 225
+  Input2_val (w + offset): 255
+  Product: 57375
+  Quantized_multiplier: 1451819008
+  Output_shift: -8
+  After multiplication: 152
+  Unclamped result: 107
+  Final output: 107
+  ---
+Index: 6
+  Input1 (x): 91
+  Input2 (w): 127
+  Input1_val (x + offset): 219
+  Input2_val (w + offset): 255
+  Product: 55845
+  Quantized_multiplier: 1451819008
+  Output_shift: -8
+  After multiplication: 147
+  Unclamped result: 102
+  Final output: 102
+  ---
+Index: 7
+  Input1 (x): -25
+  Input2 (w): 127
+  Input1_val (x + offset): 103
+  Input2_val (w + offset): 255
+  Product: 26265
+  Quantized_multiplier: 1451819008
+  Output_shift: -8
+  After multiplication: 69
+  Unclamped result: 24
+  Final output: 24
+  ---
+Index: 8
+  Input1 (x): -66
+  Input2 (w): 127
+  Input1_val (x + offset): 62
+  Input2_val (w + offset): 255
+  Product: 15810
+  Quantized_multiplier: 1451819008
+  Output_shift: -8
+  After multiplication: 42
+  Unclamped result: -3
+  Final output: -3
+  ---

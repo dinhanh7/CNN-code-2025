@@ -1,0 +1,8 @@
+OP #94: HARD_SWISH
+
+=== OFM ===
+name    : build_efficientnetv2_b0_full_bnless/block5b_se_reduce/truediv;build_efficientnetv2_b0_full_bnless/block1a_project_activation/truediv/y;build_efficientnetv2_b0_full_bnless/block1a_project_activation/add/y;build_efficientnetv2_b0_full_bnless/block5b_se_reduce/Relu6;build_efficientnetv2_b0_full_bnless/block5b_se_reduce/add;build_efficientnetv2_b0_full_bnless/block5b_se_reduce/mul;build_efficientnetv2_b0_full_bnless/block2a_expand_activation/truediv;build_efficientnetv2_b0_full_bnless/block1a_project_activation/truediv/y
+shape   : [1, 1, 1, 28]
+values(int):
+[[[[ -81  -71   -4 -123 -115  -58  -53 -126 -107  -62  -64 -106  -77  -74  -43  -73 -112    9 -111 -105  -84    1
+    -104 -100 -104  -22 -127  -73]]]]

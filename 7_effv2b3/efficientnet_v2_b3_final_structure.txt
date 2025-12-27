@@ -1,0 +1,171 @@
+CẤU TRÚC CHI TIẾT EFFICIENTNET V2 B3
+Input Shape: (300, 300, 3)
+=======================================================================================================================================
+Block      | Type     | Layer Role           | L-Type   | Kernel   | Stride   | MACs (M)       
+---------------------------------------------------------------------------------------------------------------------------------------
+block1a    | Fused    | Fused 3x3            | Spatial  | 3x3      | 1x1      | 129.60 M       
+---------------------------------------------------------------------------------------------------------------------------------------
+block1b    | Fused    | Fused 3x3            | Spatial  | 3x3      | 1x1      | 51.84 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block2a    | Fused    | Fused 3x3            | Spatial  | 3x3      | 2x2      | 51.84 M        
+block2a    | Fused    | Project              | PWC      | 1x1      | 1x1      | 14.40 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block2b    | Fused    | Fused 3x3            | Spatial  | 3x3      | 1x1      | 324.00 M       
+block2b    | Fused    | Project              | PWC      | 1x1      | 1x1      | 36.00 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block2c    | Fused    | Fused 3x3            | Spatial  | 3x3      | 1x1      | 324.00 M       
+block2c    | Fused    | Project              | PWC      | 1x1      | 1x1      | 36.00 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block3a    | Fused    | Fused 3x3            | Spatial  | 3x3      | 2x2      | 83.17 M        
+block3a    | Fused    | Project              | PWC      | 1x1      | 1x1      | 12.94 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block3b    | Fused    | Fused 3x3            | Spatial  | 3x3      | 1x1      | 163.02 M       
+block3b    | Fused    | Project              | PWC      | 1x1      | 1x1      | 18.11 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block3c    | Fused    | Fused 3x3            | Spatial  | 3x3      | 1x1      | 163.02 M       
+block3c    | Fused    | Project              | PWC      | 1x1      | 1x1      | 18.11 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block4a    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 18.11 M        
+block4a    | MBConv   | Depthwise            | DWC      | 3x3      | 2x2      | 0.73 M         
+block4a    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.00 M         
+block4a    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.00 M         
+block4a    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 9.06 M         
+---------------------------------------------------------------------------------------------------------------------------------------
+block4b    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 18.11 M        
+block4b    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.46 M         
+block4b    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.01 M         
+block4b    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.01 M         
+block4b    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 18.11 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block4c    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 18.11 M        
+block4c    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.46 M         
+block4c    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.01 M         
+block4c    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.01 M         
+block4c    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 18.11 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block4d    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 18.11 M        
+block4d    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.46 M         
+block4d    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.01 M         
+block4d    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.01 M         
+block4d    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 18.11 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block4e    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 18.11 M        
+block4e    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.46 M         
+block4e    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.01 M         
+block4e    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.01 M         
+block4e    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 18.11 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block5a    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 27.17 M        
+block5a    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 2.18 M         
+block5a    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.02 M         
+block5a    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.02 M         
+block5a    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 32.99 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block5b    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 40.06 M        
+block5b    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 2.65 M         
+block5b    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.03 M         
+block5b    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.03 M         
+block5b    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 40.06 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block5c    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 40.06 M        
+block5c    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 2.65 M         
+block5c    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.03 M         
+block5c    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.03 M         
+block5c    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 40.06 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block5d    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 40.06 M        
+block5d    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 2.65 M         
+block5d    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.03 M         
+block5d    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.03 M         
+block5d    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 40.06 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block5e    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 40.06 M        
+block5e    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 2.65 M         
+block5e    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.03 M         
+block5e    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.03 M         
+block5e    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 40.06 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block5f    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 40.06 M        
+block5f    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 2.65 M         
+block5f    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.03 M         
+block5f    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.03 M         
+block5f    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 40.06 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block5g    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 40.06 M        
+block5g    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 2.65 M         
+block5g    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.03 M         
+block5g    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.03 M         
+block5g    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 40.06 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block6a    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 40.06 M        
+block6a    | MBConv   | Depthwise            | DWC      | 3x3      | 2x2      | 0.73 M         
+block6a    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.03 M         
+block6a    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.03 M         
+block6a    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 18.93 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block6b    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 32.29 M        
+block6b    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.25 M         
+block6b    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.08 M         
+block6b    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.08 M         
+block6b    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 32.29 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block6c    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 32.29 M        
+block6c    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.25 M         
+block6c    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.08 M         
+block6c    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.08 M         
+block6c    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 32.29 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block6d    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 32.29 M        
+block6d    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.25 M         
+block6d    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.08 M         
+block6d    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.08 M         
+block6d    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 32.29 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block6e    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 32.29 M        
+block6e    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.25 M         
+block6e    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.08 M         
+block6e    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.08 M         
+block6e    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 32.29 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block6f    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 32.29 M        
+block6f    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.25 M         
+block6f    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.08 M         
+block6f    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.08 M         
+block6f    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 32.29 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block6g    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 32.29 M        
+block6g    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.25 M         
+block6g    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.08 M         
+block6g    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.08 M         
+block6g    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 32.29 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block6h    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 32.29 M        
+block6h    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.25 M         
+block6h    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.08 M         
+block6h    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.08 M         
+block6h    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 32.29 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block6i    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 32.29 M        
+block6i    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.25 M         
+block6i    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.08 M         
+block6i    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.08 M         
+block6i    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 32.29 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block6j    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 32.29 M        
+block6j    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.25 M         
+block6j    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.08 M         
+block6j    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.08 M         
+block6j    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 32.29 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block6k    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 32.29 M        
+block6k    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.25 M         
+block6k    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.08 M         
+block6k    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.08 M         
+block6k    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 32.29 M        
+---------------------------------------------------------------------------------------------------------------------------------------
+block6l    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 32.29 M        
+block6l    | MBConv   | Depthwise            | DWC      | 3x3      | 1x1      | 1.25 M         
+block6l    | MBConv   | SE-Block             | PWC      | 1x1      | 1x1      | 0.08 M         
+block6l    | MBConv   | Expand               | PWC      | 1x1      | 1x1      | 0.08 M         
+block6l    | MBConv   | Project              | PWC      | 1x1      | 1x1      | 32.29 M        
+---------------------------------------------------------------------------------------------------------------------------------------

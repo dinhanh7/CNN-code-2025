@@ -1,0 +1,2 @@
+MISMATCH LOG FOR CONV_2D
+Ref File: sum_xw_bias_ref.txt (Comparing SUM_XW + BIAS)

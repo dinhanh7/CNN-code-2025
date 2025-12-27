@@ -1,0 +1,15 @@
+{
+  "index": 16,
+  "name": "Const_1",
+  "shape": [
+    1,
+    1,
+    1,
+    3
+  ],
+  "dtype": "<class 'numpy.int8'>",
+  "quantization": [
+    0.0019019608153030276,
+    -128
+  ]
+}

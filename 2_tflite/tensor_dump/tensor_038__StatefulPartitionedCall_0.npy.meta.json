@@ -1,0 +1,13 @@
+{
+  "index": 38,
+  "name": "StatefulPartitionedCall:0",
+  "shape": [
+    1,
+    1000
+  ],
+  "dtype": "<class 'numpy.int8'>",
+  "quantization": [
+    0.00390625,
+    -128
+  ]
+}

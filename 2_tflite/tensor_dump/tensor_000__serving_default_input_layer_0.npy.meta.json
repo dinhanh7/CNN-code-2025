@@ -1,0 +1,15 @@
+{
+  "index": 0,
+  "name": "serving_default_input_layer:0",
+  "shape": [
+    1,
+    224,
+    224,
+    3
+  ],
+  "dtype": "<class 'numpy.int8'>",
+  "quantization": [
+    1.0,
+    -128
+  ]
+}

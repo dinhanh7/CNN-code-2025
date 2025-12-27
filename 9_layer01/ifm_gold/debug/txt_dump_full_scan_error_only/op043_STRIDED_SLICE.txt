@@ -1,0 +1,7 @@
+OP #43: STRIDED_SLICE
+
+=== OFM ===
+name    : build_efficientnetv2_b0_full_bnless/block4b_se_reshape/strided_slice
+shape   : []
+values(int):
+1

@@ -1,0 +1,20 @@
+--- IFM ---
+Shape: (1, 7, 7, 1152)
+Scale: 0.10555970668792725
+Zero Point: -6
+
+--- WEIGHT ---
+Shape: (48, 1, 1, 1152)
+Scale: 0.0
+Zero Point: 0
+
+--- BIAS ---
+Shape: (48,)
+Scale: 0.0
+Zero Point: 0
+
+--- OFM ---
+Shape: (1, 28, 28, 48)
+Scale: 0.33884701132774353
+Zero Point: 6
+

@@ -1,0 +1,15 @@
+{
+  "index": 49,
+  "name": "",
+  "shape": [
+    1,
+    112,
+    112,
+    27
+  ],
+  "dtype": "<class 'numpy.int8'>",
+  "quantization": [
+    0.0,
+    0
+  ]
+}

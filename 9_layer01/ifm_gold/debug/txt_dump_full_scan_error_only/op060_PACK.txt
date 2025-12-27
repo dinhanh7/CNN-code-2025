@@ -1,0 +1,7 @@
+OP #60: PACK
+
+=== OFM ===
+name    : build_efficientnetv2_b0_full_bnless/block4c_se_reshape/Reshape/shape
+shape   : [4]
+values(int):
+[  1   1   1 384]

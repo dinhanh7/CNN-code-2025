@@ -1,0 +1,13 @@
+{
+  "index": 2,
+  "name": "mini_efficientnetv2_bnless/predictions/MatMul1",
+  "shape": [
+    1000,
+    32
+  ],
+  "dtype": "<class 'numpy.int8'>",
+  "quantization": [
+    0.0006003521848469973,
+    0
+  ]
+}
